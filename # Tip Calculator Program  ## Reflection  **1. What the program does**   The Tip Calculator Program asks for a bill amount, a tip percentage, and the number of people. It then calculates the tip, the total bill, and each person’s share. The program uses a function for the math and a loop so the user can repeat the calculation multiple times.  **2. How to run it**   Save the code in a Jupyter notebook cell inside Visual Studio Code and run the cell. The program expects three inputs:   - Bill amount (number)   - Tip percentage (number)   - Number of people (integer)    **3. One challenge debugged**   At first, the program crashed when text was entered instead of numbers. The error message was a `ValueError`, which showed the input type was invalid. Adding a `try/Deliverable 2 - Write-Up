@@ -1,0 +1,15 @@
+# Tip Calculator Program
+
+## Reflection
+
+**1. What the program does**  
+The Tip Calculator Program asks for a bill amount, a tip percentage, and the number of people. It then calculates the tip, the total bill, and each person’s share. The program uses a function for the math and a loop so the user can repeat the calculation multiple times.
+
+**2. How to run it**  
+Save the code in a Jupyter notebook cell inside Visual Studio Code and run the cell. The program expects three inputs:  
+- Bill amount (number)  
+- Tip percentage (number)  
+- Number of people (integer)  
+
+**3. One challenge debugged**  
+At first, the program crashed when text was entered instead of numbers. The error message was a `ValueError`, which showed the input type was invalid. Adding a `try/except ValueError` block fixed the issue, so now the program prints a clear message instead of stopping.
